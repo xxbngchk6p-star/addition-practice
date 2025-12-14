@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>三個數字加法練習</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="title">
+      <h1 id="title">三個數字加法練習</h1>
+
+      <div class="problem" aria-label="加法題目">
+        <span class="num" id="numA">0</span>
+        <span class="op">+</span>
+        <span class="num" id="numB">0</span>
+        <span class="op">+</span>
+        <span class="num" id="numC">0</span>
+        <span class="op">=</span>
+
+        <input
+          id="answerInput"
+          class="answer"
+          type="text"
+          inputmode="numeric"
+          autocomplete="off"
+          placeholder="輸入答案"
+          aria-label="答案輸入框"
+        />
+      </div>
+
+      <p class="hint" id="hintText">只能輸入數字（不可空白）。按 Enter 也可以送出。</p>
+
+      <button id="submitBtn" class="btn" type="button" disabled>
+        送出
+      </button>
+
+      <section id="resultPanel" class="result hidden" aria-live="polite">
+        <div class="status" id="statusText"></div>
+
+        <div class="details">
+          <div>你的答案：<strong id="yourAnswerText">-</strong></div>
+          <div>正確答案：<strong id="correctAnswerText">-</strong></div>
+        </div>
+
+        <div class="steps">
+          <div class="steps-title">解題步驟</div>
+          <ol>
+            <li id="step1Text"></li>
+            <li id="step2Text"></li>
+          </ol>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
